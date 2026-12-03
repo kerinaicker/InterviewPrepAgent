@@ -1,0 +1,6 @@
+{
+  "name": "InterviewPrepAgent",
+  "description": "Grounded interview prep pack generator with automated rule verification, prompt-injection defense, and human-in-the-loop approval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
